@@ -1,0 +1,51 @@
+game_id,title,genres,themes,multiplayer,difficulty,avg_rating
+1,The Witcher 3,RPG Open-World Fantasy Action,medieval magic adventure exploration,0,3,4.8
+2,Skyrim,RPG Open-World Fantasy Magic,dragons magic exploration quests,0,3,4.7
+3,Elden Ring,RPG Action Souls-like Dark-Fantasy,dark-fantasy challenging bosses open-world,0,5,4.9
+4,Dark Souls,RPG Action Souls-like Challenging,dark-fantasy difficult bosses,0,5,4.6
+5,Call of Duty,FPS Shooter Multiplayer Military,combat military warfare team-based,1,2,4.2
+6,Battlefield,FPS Shooter Multiplayer Vehicles,combat military vehicles warfare,1,2,4.0
+7,Valorant,FPS Tactical Multiplayer Competitive,tactical competitive esports team-based,1,4,4.5
+8,League of Legends,MOBA Strategy Multiplayer Competitive,competitive esports team-based strategy,1,4,4.3
+9,Dota 2,MOBA Strategy Multiplayer Complex,competitive complex esports team-based,1,5,4.4
+10,Minecraft,Sandbox Survival Creative Building,creativity building exploration sandbox,1,1,4.9
+11,Terraria,Sandbox Action Adventure 2D,exploration building combat adventure,1,2,4.6
+12,Stardew Valley,Simulation RPG Farming Relaxing,peaceful farming social crafting,0,1,4.8
+13,Animal Crossing,Simulation Social Casual Relaxing,cute peaceful customization social,1,1,4.7
+14,Grand Theft Auto V,Action Open-World Crime Urban,crime heist story urban,1,2,4.5
+15,Red Dead Redemption 2,Action Open-World Western Story-rich,western story emotional historical,0,3,4.9
+16,The Last of Us,Action Adventure Survival Story-rich,post-apocalyptic emotional story zombies,0,3,4.8
+17,God of War,Action Adventure Mythology Combat,mythology combat story epic,0,4,4.9
+18,Fortnite,Battle-Royale Shooter Multiplayer,building competitive social fast-paced,1,3,4.1
+19,Apex Legends,Battle-Royale FPS Multiplayer Fast-paced,fast-paced hero-based abilities tactical,1,3,4.4
+20,Overwatch,FPS Hero-Shooter Multiplayer Team-based,hero-based abilities team-based objective,1,3,4.2
+21,Civilization VI,Strategy Turn-based 4X Historical,empire-building historical deep strategic,0,4,4.7
+22,Hollow Knight,Metroidvania Platformer Indie,exploration challenging art beautiful,0,4,4.8
+23,Hades,Roguelike Action Indie Mythology,replayable story mythology fast-paced,0,3,4.7
+24,Among Us,Social-Deduction Multiplayer Party,deception party fun social,1,1,4.0
+25,Portal 2,Puzzle Platformer Sci-fi Humor,physics humor co-op puzzle,1,3,4.9
+26,Resident Evil,Horror Survival Action Zombies,atmospheric tense survival horror,0,3,4.5
+27,Spider-Man,Action Adventure Superhero Open-World,traversal story marvel open-world,0,3,4.8
+28,FIFA 23,Sports Simulation Soccer Multiplayer,realistic competitive soccer simulation,1,2,4.1
+29,Rocket League,Sports Racing Multiplayer Competitive,fast-paced unique competitive skill-based,1,3,4.3
+30,Cyberpunk 2077,RPG Open-World Sci-fi Cyberpunk,dystopian story choices cyberpunk,0,3,4.0
+31,Doom Eternal,FPS Action Shooter Demons Fast-paced,demons hell fast-paced shooter action,0,4,4.8
+32,Genshin Impact,Simulation RPG Farming Gacha,anime exploration magic farming casual,1,2,4.6
+33,Celeste,Metroidvania Platformer Indie Challenging,platformer pixel-art challenging emotional,0,4,4.9
+34,Disco Elysium,Platformer Indie Story-rich,platformer challenging story-rich pixel-art,0,4,4.8
+35,Rust,Survival Multiplayer Sandbox PVP,survival base-building crafting pvp toxic,1,4,4.3
+36,Subnautica,Survival Multiplayer PvP Building,survival base-building crafting pvp tension,1,4,4.5
+37,Dead by Daylight,Horror Multiplayer Asymmetric Survival,horror survival asymmetric killer team-based,1,3,4.2
+38,Fall Guys,Platformer Battle-Royale Multiplayer Party,party mini-games physics funny casual,1,1,4.1
+39,Phasmophobia,Horror Multiplayer Asymmetric Survival,ghosts horror team-based VR psychological,1,3,4.6
+40,Bloodborne,RPG Action Souls-like,dark-fantasy challenging lovecraftian bosses,0,5,4.8
+41,Sekiro,RPG Action Souls-like,dark-fantasy challenging samurai parry,0,5,4.9
+42,Destiny 2,FPS Looter-Shooter Multiplayer,sci-fi shooter powers co-op pvp,1,3,4.2
+43,Warframe,FPS Looter-Shooter Multiplayer,sci-fi space ninjas grinding co-op,1,3,4.3
+44,Rainbow Six Siege,FPS Looter-Shooter Multiplayer,tactical shooter operator destruction pvp,1,4,4.4
+45,Cities: Skylines,Strategy City-Builder Simulation,city-building management relaxing creative,0,3,4.7
+46,RimWorld,Strategy City-Builder Simulation,city-building management simulation moddable,0,3,4.8
+47,Factorio,Strategy Base-Building Survival,colony-sim management survival moddable,0,4,4.9
+48,Baldur's Gate 3,RPG Strategy Turn-based Story-rich,dnd story-rich choices fantasy co-op,1,4,4.9
+49,Palworld,Survival Multiplayer Creature-Collector Building,survival creature-collector base-building co-op,1,2,4.5
+50,Helldivers 2,FPS Co-op Shooter Cinematic,co-op shooter bugs robots cinematic,1,3,4.6
